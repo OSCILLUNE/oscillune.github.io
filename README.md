@@ -7,4 +7,4 @@ Public homepage for OSCILLUNE's AKAI MPC Sample mods and hardware jams. Publishe
 - Project banners come from their existing public project pages. The crossover and crew illustrations are new generated artwork for OSCILLUNE.
 - To preview: run `python3 -m http.server 8000` from this folder. A local preview will use the fallback videos unless it also serves a copy of the SampleTERM site.
 
-The nine crew portraits in `assets/crew/` are unaltered LCD screenshots from the public [ArpeggiGator manual](https://oscillune.github.io/ArpeggiGator/). Little CRT is a guest from SampleTERM, not a tenth ArpeggiGator engine.
+The studio portrait is generated artwork inspired by the nine original [ArpeggiGator](https://oscillune.github.io/ArpeggiGator/) animations. Little CRT is a guest from SampleTERM.
