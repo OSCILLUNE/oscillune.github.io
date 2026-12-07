@@ -18,7 +18,13 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="wrap top">
-  <a class="brand" href="/" aria-label="OSCILLUNE home"><img src="assets/wave.svg" width="32" height="32" alt=""> OSCILLUNE</a>
+  <div class="top-left">
+    <a class="brand" href="/" aria-label="OSCILLUNE home"><img src="assets/wave.svg" width="32" height="32" alt=""> OSCILLUNE</a>
+    <div class="top-support" aria-label="Support OSCILLUNE">
+      <a class="support-chip kofi-chip" href="https://ko-fi.com/arpeggigator">Ko-fi <span aria-hidden="true">↗</span></a>
+      <a class="support-chip" href="https://github.com/sponsors/OSCILLUNE">GitHub Sponsors <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
   <nav aria-label="Main"><a href="#mods">Mods</a><a href="#videos">Videos</a><a href="#crew">Crew</a><a href="#support">Support</a></nav>
 </header>
 <main id="main">
@@ -69,19 +75,55 @@
       <a class="video" href="https://www.youtube.com/watch?v=T52krsVKHVw"><div class="thumbnail"><img src="https://i.ytimg.com/vi/T52krsVKHVw/hqdefault.jpg" width="480" height="360" loading="lazy" alt=""><span aria-hidden="true">▶</span></div><strong>T-Rex Chases ArpeggiGator! | AKAI MPC Sample Mod for Firmware 1.3 &amp; 1.4</strong></a>
     </div>
   </section>
-  <section id="crew" class="wrap section crew" aria-labelledby="crew-title">
-    <figure class="frame crew-art"><img src="assets/crew.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="Pixel-art group portrait of ArpeggiGator, T-Rex, the aviator Bombardino, the little CRT and a cat guarding a chess king"><figcaption><span>STUDIO CAM 02</span><span>THE CREW / GROUP PHOTO</span></figcaption></figure>
-    <div>
-      <p class="label">03 / IN THE STUDIO</p><h2 id="crew-title">Meet the crew.</h2>
-      <p class="intro">The fictional faces behind the mods. They share one sampler and disagree on who gets the headphones.</p>
-      <dl class="roll">
-        <div><dt>ArpeggiGator</dt><dd>In charge of the notes. Usually.</dd></div>
-        <div><dt>T-Rex</dt><dd>Loud headphones, short arms.</dd></div>
-        <div><dt>Bombardino</dt><dd>Melodies with a flight plan.</dd></div>
-        <div><dt>The chess cat</dt><dd>Won’t take its paw off the king.</dd></div>
-        <div><dt>The little CRT</dt><dd>Always ready with a prompt.</dd></div>
-      </dl>
-    </div>
+  <section id="crew" class="wrap section" aria-labelledby="crew-title">
+    <p class="label">03 / IN THE STUDIO</p>
+    <div class="section-head"><h2 id="crew-title">Meet the crew.</h2><a class="button secondary" href="/ArpeggiGator/">ArpeggiGator manual ↗</a></div>
+    <p class="intro">Nine engines share the MPC Sample. Here they are as they appear on its screen.</p>
+    <figure class="frame crew-sheet">
+      <ol class="crew-grid">
+        <li class="crew-card">
+          <img src="assets/crew/arp.png" width="160" height="136" loading="lazy" decoding="async" alt="Original ArpeggiGator LCD artwork for ARPEGGIATOR">
+          <div class="crew-caption"><span class="crew-number" aria-hidden="true">01</span><div><h3>ARPEGGIATOR</h3><p>Turns held pads into repeating note patterns.</p></div></div>
+        </li>
+        <li class="crew-card">
+          <img src="assets/crew/melody.png" width="160" height="136" loading="lazy" decoding="async" alt="Original ArpeggiGator LCD artwork for MELODY">
+          <div class="crew-caption"><span class="crew-number" aria-hidden="true">02</span><div><h3>MELODY</h3><p>Plays a set phrase from one root pad.</p></div></div>
+        </li>
+        <li class="crew-card">
+          <img src="assets/crew/mutator.png" width="160" height="136" loading="lazy" decoding="async" alt="Original ArpeggiGator LCD artwork for MUTATOR">
+          <div class="crew-caption"><span class="crew-number" aria-hidden="true">03</span><div><h3>MUTATOR</h3><p>Changes a held-pad phrase as it plays.</p></div></div>
+        </li>
+        <li class="crew-card">
+          <img src="assets/crew/accordator.png" width="160" height="136" loading="lazy" decoding="async" alt="Original ArpeggiGator LCD artwork for ACCORDATOR">
+          <div class="crew-caption"><span class="crew-number" aria-hidden="true">04</span><div><h3>ACCORDATOR</h3><p>Builds chords with different moods and voicings.</p></div></div>
+        </li>
+        <li class="crew-card">
+          <img src="assets/crew/orbitator.png" width="160" height="136" loading="lazy" decoding="async" alt="Original ArpeggiGator LCD artwork for ORBITATOR">
+          <div class="crew-caption"><span class="crew-number" aria-hidden="true">05</span><div><h3>ORBITATOR</h3><p>Spins a sample into clouds of pitched grains.</p></div></div>
+        </li>
+        <li class="crew-card">
+          <img src="assets/crew/autokrator.png" width="160" height="136" loading="lazy" decoding="async" alt="Original ArpeggiGator LCD artwork for AUTOKRATOR">
+          <div class="crew-caption"><span class="crew-number" aria-hidden="true">06</span><div><h3>AUTOKRATOR</h3><p>Layers two Euclidean rhythms with rotation and swing.</p></div></div>
+        </li>
+        <li class="crew-card">
+          <img src="assets/crew/rotator.png" width="160" height="136" loading="lazy" decoding="async" alt="Original ArpeggiGator LCD artwork for ROTATOR">
+          <div class="crew-caption"><span class="crew-number" aria-hidden="true">07</span><div><h3>ROTATOR</h3><p>Bends a groove with phase shifts, repeats and stutters.</p></div></div>
+        </li>
+        <li class="crew-card">
+          <img src="assets/crew/trex.png" width="160" height="136" loading="lazy" decoding="async" alt="Original ArpeggiGator LCD artwork for T-REX">
+          <div class="crew-caption"><span class="crew-number" aria-hidden="true">08</span><div><h3>T-REX</h3><p>A stomp that speeds up into a chase.</p></div></div>
+        </li>
+        <li class="crew-card">
+          <img src="assets/crew/bombardino.png" width="160" height="136" loading="lazy" decoding="async" alt="Original ArpeggiGator LCD artwork for BOMBARDINO">
+          <div class="crew-caption"><span class="crew-number" aria-hidden="true">09</span><div><h3>BOMBARDINO</h3><p>A one-sample groove with four pitched phrases.</p></div></div>
+        </li>
+      </ol>
+      <figcaption><span>STUDIO CAM 02</span><span>ARPEGGIGATOR / ORIGINAL MPC LCD CAPTURES</span></figcaption>
+    </figure>
+    <aside class="studio-guest" aria-label="Guest from SampleTERM">
+      <span class="crt-portrait" aria-hidden="true"></span>
+      <div><p class="label">STUDIO GUEST</p><p><strong>Little CRT</strong> <span>·</span> <a href="/SampleTERM/">SampleTERM friend</a> :)</p></div>
+    </aside>
   </section>
   <section id="support" class="wrap section" aria-labelledby="support-title">
     <div class="support">
