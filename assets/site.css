@@ -40,6 +40,7 @@ figcaption span:first-child{color:var(--mint)}
 .project,.video,.support{background:var(--panel);border:1px solid var(--line);border-radius:.8rem}
 .project{display:flex;flex-direction:column;min-width:0}
 .project-art{display:block;margin:.42rem .42rem 0}.project-art img{width:100%;aspect-ratio:3/2;object-fit:contain;border-radius:.55rem;background:#101626}
+.emupler-card .project-art img,.hit-speed-card .project-art img{aspect-ratio:16/9;object-fit:cover;object-position:center top}
 .project-copy{padding:1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
 .project-copy p:not(.label){color:var(--dim);margin:.58rem 0}.project-copy .compat{margin-top:auto!important;padding-top:.45rem}
 .project-copy .buttons{margin-top:.55rem}
