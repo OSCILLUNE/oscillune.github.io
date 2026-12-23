@@ -8,3 +8,25 @@ Public homepage for OSCILLUNE's AKAI MPC Sample mods and hardware jams. Publishe
 - To preview: run `python3 -m http.server 8000` from this folder. A local preview will use the fallback videos unless it also serves a copy of the SampleTERM site.
 
 The studio portrait is generated artwork inspired by the nine original [ArpeggiGator](https://oscillune.github.io/ArpeggiGator/) animations. Little CRT is a guest from SampleTERM.
+
+
+## Also by OSCILLUNE
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="https://oscillune.github.io/SampleTERM/"><img src="https://raw.githubusercontent.com/OSCILLUNE/SampleTERM/main/docs/assets/sampleterm-banner.webp" height="180" alt="SampleTERM"></a></td>
+<td align="center" width="50%"><a href="https://github.com/OSCILLUNE/hit-speed#readme"><img src="https://raw.githubusercontent.com/OSCILLUNE/hit-speed/main/media/hit-speed-cover.jpeg" height="180" alt="HIT SPEED"></a></td>
+</tr>
+<tr>
+<td align="center">A real Bash shell and on-device SampleCHECK diagnostics for the AKAI MPC Sample.</td>
+<td align="center">An original PlayStation homebrew arcade racer with five courses, four drivers and an original soundtrack.</td>
+</tr>
+<tr>
+<td align="center"><a href="https://oscillune.github.io/SampleTERM/">Website ↗</a></td>
+<td align="center"><a href="https://github.com/OSCILLUNE/hit-speed/blob/main/DOWNLOADS.md">Downloads ↗</a></td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/OSCILLUNE/SampleTERM">GitHub ↗</a></td>
+<td align="center"><a href="https://github.com/OSCILLUNE/hit-speed">GitHub ↗</a></td>
+</tr>
+</table>
