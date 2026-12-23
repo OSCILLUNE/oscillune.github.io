@@ -30,3 +30,23 @@ The studio portrait is generated artwork inspired by the nine original [ArpeggiG
 <td align="center"><a href="https://github.com/OSCILLUNE/hit-speed">GitHub ↗</a></td>
 </tr>
 </table>
+
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="https://github.com/OSCILLUNE/atb#readme"><img src="https://raw.githubusercontent.com/OSCILLUNE/atb/main/docs/atb-splash-3x.png" height="180" alt="Antonio the Bouncer"></a></td>
+<td align="center" width="50%"><a href="https://oscillune.github.io/ArpeggiGator/"><img src="https://raw.githubusercontent.com/OSCILLUNE/ArpeggiGator/main/assets/readme-user-banner.webp" height="180" alt="ArpeggiGator"></a></td>
+</tr>
+<tr>
+<td align="center">One SD card. Pick which installed mod starts on your AKAI MPC Sample, or return to the original interface.</td>
+<td align="center">Nine musical engines for the AKAI MPC Sample, from arpeggios to generative melodies.</td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/OSCILLUNE/atb/releases/tag/v0.1.0">Downloads ↗</a></td>
+<td align="center"><a href="https://oscillune.github.io/ArpeggiGator/">Website ↗</a></td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/OSCILLUNE/atb">GitHub ↗</a></td>
+<td align="center"><a href="https://github.com/OSCILLUNE/ArpeggiGator">GitHub ↗</a></td>
+</tr>
+</table>
