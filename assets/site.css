@@ -75,3 +75,15 @@ figcaption span:first-child{color:var(--mint)}
 .guest-credit strong,.guest-credit a{color:var(--mint)}
 @media(max-width:50rem){.crew{grid-template-columns:minmax(0,1fr)}.crew-art{order:2}}
 @media(max-width:23rem){.roll div{grid-template-columns:minmax(6.5rem,auto) minmax(0,1fr)}}
+
+/* Antonio: one full-width band beneath the four existing project cards. */
+.antonio-card{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,calc(50% - .08rem)) minmax(0,1fr);align-items:center;background:linear-gradient(115deg,#182035,#22253a)}
+.antonio-card .project-art{margin:.42rem}
+.antonio-card .project-art img{aspect-ratio:4/3;object-fit:contain}
+.antonio-card .project-copy{padding:clamp(.85rem,1.8vw,1.5rem) clamp(1.1rem,3vw,2.4rem);gap:.1rem;min-width:0}
+.antonio-card .project-copy h3{font-size:clamp(2rem,4vw,3.8rem);text-wrap:balance}
+.antonio-card h3 span,.antonio-card .label{color:var(--gold)}
+.antonio-card .lamp{background:var(--gold);box-shadow:0 0 .75rem #ffda8b6b}
+.antonio-card .project-copy .antonio-tagline{color:var(--ink);font-weight:760;font-size:1.04rem;margin-top:.85rem}
+.antonio-card .project-copy .compat{margin-top:.65rem!important}
+@media(max-width:50rem){.antonio-card{grid-template-columns:minmax(0,1fr)}.antonio-card .project-copy{padding:1.1rem 1.2rem 1.3rem}}
